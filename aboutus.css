@@ -6,11 +6,9 @@
     text-align: center;
 }
 
-
-
 h1{
     font-size: 40px;
-    color: blue;
+    color: black;
     margin-top: 8%;
     font-family: 'Courier New', Courier, monospace;
 }
@@ -18,5 +16,8 @@ h1{
 p{
     margin-top: 2%;
     font-size: 15px;
+    color: darkgray;
 
 }
+
+

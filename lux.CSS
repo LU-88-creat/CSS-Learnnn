@@ -102,7 +102,7 @@ nav ul li a{
     cursor: pointer;
     background-color: darkorange;
     outline: 1px solid;
-    transition: 0.5s ease-in;
+    transition: 0.3s ease-in;
 }
 
 
