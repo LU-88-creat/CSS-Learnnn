@@ -1,4 +1,156 @@
 *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+#about{
+    padding:80px 10%;
+    background:#f8f9fa;
+}
+
+.about-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+
+.about-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.about-header h2{
+    font-size:2.8rem;
+    color:chocolate;
+    margin-bottom:20px;
+}
+
+.about-header p{
+    max-width:850px;
+    margin:auto;
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+}
+
+
+.about-content{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:30px;
+}
+
+
+.about-card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s ease;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+}
+
+.about-card h3{
+    color:chocolate;
+    margin-bottom:15px;
+    font-size:1.6rem;
+}
+
+.about-card p{
+    color:#555;
+    line-height:1.8;
+}
+
+.about-card ul{
+    list-style:none;
+    margin-top:15px;
+}
+
+.about-card ul li{
+    background:#f5f5f5;
+    padding:12px 15px;
+    margin-bottom:10px;
+    border-left:5px solid chocolate;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.about-card ul li:hover{
+    background:chocolate;
+    color:#fff;
+    transform:translateX(8px);
+}
+
+
+@media (max-width:992px){
+
+    #about{
+        padding:70px 6%;
+    }
+
+    .about-header h2{
+        font-size:2.3rem;
+    }
+
+    .about-header p{
+        font-size:17px;
+    }
+
+    .about-content{
+        grid-template-columns:1fr;
+    }
+
+    .about-card{
+        padding:25px;
+    }
+}
+
+@media (max-width:600px){
+
+    #about{
+        padding:50px 20px;
+    }
+
+    .about-header{
+        margin-bottom:40px;
+    }
+
+    .about-header h2{
+        font-size:2rem;
+    }
+
+    .about-header p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .about-card{
+        padding:20px;
+        border-radius:12px;
+    }
+
+    .about-card h3{
+        font-size:1.3rem;
+    }
+
+    .about-card p{
+        font-size:15px;
+    }
+
+    .about-card ul li{
+        padding:10px 12px;
+        font-size:15px;
+    }
+}
+
+
+
+/* *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -6,7 +158,7 @@
     text-align: center;
 }
 
-h1{
+/* h1{
     font-size: 40px;
     color: black;
     margin-top: 8%;
@@ -18,6 +170,6 @@ p{
     font-size: 15px;
     color: darkgray;
 
-}
+} */ */
 
 
