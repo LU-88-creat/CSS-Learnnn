@@ -33,9 +33,7 @@
     line-height:1.8;
 }
 
-/* ==========================
-   GRID LAYOUT
-========================== */
+
 
 .experience-content{
     display:grid;
@@ -43,9 +41,6 @@
     gap:30px;
 }
 
-/* ==========================
-   EXPERIENCE CARDS
-========================== */
 
 .experience-card{
     background:#fff;
@@ -72,10 +67,6 @@
     line-height:1.7;
 }
 
-/* ==========================
-   LAPTOPS
-   (1024px - 1200px)
-========================== */
 
 @media (max-width:1200px){
 
@@ -97,10 +88,6 @@
     }
 }
 
-/* ==========================
-   TABLETS
-   (768px - 1023px)
-========================== */
 
 @media (max-width:992px){
 
@@ -121,10 +108,6 @@
     }
 }
 
-/* ==========================
-   MOBILE PHONES
-   (Below 768px)
-========================== */
 
 @media (max-width:768px){
 
@@ -162,15 +145,13 @@
     }
 }
 
-/* ==========================
-   SMALL PHONES
-   (Below 480px)
-========================== */
+
 
 @media (max-width:480px){
 
     .experience-header h2{
         font-size:1.8rem;
+        
     }
 
     .experience-header p{
@@ -192,6 +173,3 @@
 }
 
 
-/* h1{
-    margin: 8% auto 25px auto;
-} */
